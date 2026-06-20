@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="gradA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F4E9C"/>
+      <stop offset="35%" stop-color="#2275D5"/>
+      <stop offset="100%" stop-color="#53A7FF"/>
+    </linearGradient>
+    <linearGradient id="gradWave" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5EA8FF"/>
+      <stop offset="100%" stop-color="#0E62C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="none"/>
+  <path d="M65 260 L112 70 L149 70 L196 260 L170 260 L162 230 L136 230 L128 260 L110 260 L102 230 L76 230 Z" fill="url(#gradA)"/>
+  <path d="M122 140 L153 140 L142 100 L130 140 Z" fill="#E8F5FF" opacity="0.15"/>
+  <path d="M70 192 C100 175 185 175 215 192 C225 198 220 208 210 208 C185 208 165 200 130 200 C110 200 88 202 70 192 Z" fill="url(#gradWave)"/>
+  <path d="M76 214 C106 196 178 196 210 214" fill="none" stroke="#DDF0FF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M90 180 C120 165 180 165 210 180" fill="none" stroke="#A4D4FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M110 150 C144 140 176 140 206 150" fill="none" stroke="#7FC1FF" stroke-width="14" stroke-linecap="round"/>
+</svg>
